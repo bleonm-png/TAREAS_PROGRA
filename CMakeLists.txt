@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 4.1)
+project(TAREAS_PROGRA)
+
+set(CMAKE_CXX_STANDARD 20)
+
+add_executable(TAREAS_PROGRA1 EdadFutura.cpp)
+add_executable(TAREAS_PROGRA2 OperacionesBasicas.cpp)
+add_executable(TAREAS_PROGRA3 IMC.cpp)
+add_executable(TAREAS_PROGRA4 AreaDeUnTriangulo.cpp)
+add_executable(TAREAS_PROGRA5 TotalaPagar.cpp)
+add_executable(TAREAS_PROGRA6 Incremento.cpp)
+add_executable(TAREAS_PROGRA7 ASCII.cpp)
+add_executable(TAREAS_PROGRA8 LetrasPar.cpp)
+add_executable(TAREAS_PROGRA9 BoolTrue.cpp)
+add_executable(TAREAS_PROGRA10 BoolFalse.cpp)
+add_executable(TAREAS_PROGRA11 Bienvenida.cpp)
+add_executable(TAREAS_PROGRA12 NombreCompleto.cpp)
+add_executable(TAREAS_PROGRA13 Extra.cpp)
